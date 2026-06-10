@@ -1,7 +1,11 @@
 # Changelog
 
-## 2.2.1 (2026-06-10)
+## 2.3.0 (2026-06-10)
+- Bumped the app version to `2.4.0`.
+- Removed `CACHE_ZGW_ZAKEN_TIMEOUT` environment variable.
+- Updated celery liveness probes to use maykin-common health checks
 
+## 2.2.1 (2026-06-10)
 - Bumped the app version to `2.3.1`.
 
 ## 2.2.0 (2026-05-29)
